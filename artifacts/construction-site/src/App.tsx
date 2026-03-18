@@ -10,6 +10,7 @@ import { Footer } from "@/components/layout/Footer";
 // Pages
 import { Home } from "@/pages/Home";
 import { Projects } from "@/pages/Projects";
+import { ProjectDetails } from "@/pages/ProjectDetails";
 import { Services } from "@/pages/Services";
 import { About } from "@/pages/About";
 import { LinkedIn } from "@/pages/LinkedIn";
@@ -34,6 +35,7 @@ function Router() {
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/projects" component={Projects} />
+          <Route path="/projects/:id" component={ProjectDetails} />
           <Route path="/services" component={Services} />
           <Route path="/about" component={About} />
           <Route path="/linkedin" component={LinkedIn} />
