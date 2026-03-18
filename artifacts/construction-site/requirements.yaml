@@ -1,0 +1,11 @@
+packages:
+  "lucide-react": "Standard icon library for UI elements"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to efficiently merge Tailwind CSS classes"
+
+images: []
+
+notes:
+  - "Using CSS IntersectionObserver for animations as requested, avoiding external animation libraries."
+  - "Styling image placeholders with gradients instead of external stock photo URLs."
+  - "Color palette heavily relies on Deep Charcoal and Safety Orange accents for an Industrial-Modern look."
