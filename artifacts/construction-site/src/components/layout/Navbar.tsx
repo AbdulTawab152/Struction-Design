@@ -34,7 +34,9 @@ export function Navbar() {
     <header
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
-        isScrolled ? "glass-nav py-3" : "bg-transparent py-5"
+        isScrolled 
+          ? "backdrop-blur-xl bg-black/30 border-b border-white/10 shadow-lg py-3" 
+          : "bg-transparent py-5"
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

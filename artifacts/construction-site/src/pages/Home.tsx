@@ -2,53 +2,13 @@ import { Link } from "wouter";
 import { ArrowRight, Building2, HardHat, Ruler, ShieldCheck, ChevronRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { HeroSection } from "@/components/hero/HeroSection";
 
 export function Home() {
   return (
     <div className="min-h-screen bg-background">
       {/* Hero Section */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden bg-[#1A1A1A]">
-        {/* Abstract Background Elements */}
-        <div className="absolute inset-0 bg-industrial-pattern opacity-20" />
-        <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/10 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3" />
-        <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-white/5 rounded-full blur-[100px] -translate-x-1/4 translate-y-1/4" />
-        
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full pt-20">
-          <Reveal delay={100} className="max-w-4xl">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-8 backdrop-blur-sm">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span className="text-white/80 text-sm font-medium tracking-wide uppercase">Award-winning Engineering Firm</span>
-            </div>
-            <h1 className="text-5xl sm:text-6xl md:text-8xl font-black text-white leading-[1.1] uppercase tracking-tight mb-8">
-              Building the <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-orange-400">Future</span>,<br />
-              One Structure at a time.
-            </h1>
-            <p className="text-lg md:text-xl text-white/70 max-w-2xl mb-10 leading-relaxed font-light">
-              Industrial-grade construction and civil engineering solutions. 
-              We blend unyielding strength with precise architectural vision.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Link href="/projects">
-                <button className="bg-primary hover:bg-primary/90 text-white px-8 py-4 rounded-sm font-bold tracking-wide transition-all flex items-center justify-center gap-2 group hover:-translate-y-1">
-                  VIEW OUR WORK
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </button>
-              </Link>
-              <Link href="/contact">
-                <button className="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-sm font-bold tracking-wide transition-all backdrop-blur-sm hover:-translate-y-1">
-                  DISCUSS A PROJECT
-                </button>
-              </Link>
-            </div>
-          </Reveal>
-        </div>
-
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce opacity-50">
-          <span className="text-white text-xs uppercase tracking-widest">Scroll</span>
-          <div className="w-[1px] h-12 bg-gradient-to-b from-white to-transparent" />
-        </div>
-      </section>
+      <HeroSection />
 
       {/* Trust Stats Bar */}
       <section className="bg-secondary relative z-20 py-16 border-b-4 border-primary">
